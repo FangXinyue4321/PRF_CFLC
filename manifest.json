@@ -1,0 +1,322 @@
+{
+  "rq1_stability": [
+    {
+      "modality": "vision",
+      "path": "experiments/rq1_convergence.py",
+      "repo_path": "experiments/rq1_stability/vision/convergence.py",
+      "status": "source",
+      "group": "rq1_stability"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/rq1_strength_analysis.py",
+      "repo_path": "experiments/rq1_stability/vision/cross_strength.py",
+      "status": "source",
+      "group": "rq1_stability"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/rq1_table1_ilc_ils.py",
+      "repo_path": "experiments/rq1_stability/vision/reproducibility.py",
+      "status": "source",
+      "group": "rq1_stability"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq1_nlp_convergence_incremental.py",
+      "repo_path": "experiments/rq1_stability/nlp/convergence.py",
+      "status": "source",
+      "group": "rq1_stability"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq1_nlp_ilc_incremental.py",
+      "repo_path": "experiments/rq1_stability/nlp/reproducibility.py",
+      "status": "source",
+      "group": "rq1_stability"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq1_nlp_strength_analysis_incremental.py",
+      "repo_path": "experiments/rq1_stability/nlp/cross_strength.py",
+      "status": "source",
+      "group": "rq1_stability"
+    },
+    {
+      "modality": "vision",
+      "path": "dataanalysis/rq1_convergence_summary.py",
+      "repo_path": "experiments/rq1_stability/vision/rq1_convergence_summary.py",
+      "status": "source",
+      "group": "rq1_stability"
+    },
+    {
+      "modality": "vision",
+      "path": "dataanalysis/rq1_convergence_threshold_statistics.py",
+      "repo_path": "experiments/rq1_stability/vision/rq1_convergence_threshold_statistics.py",
+      "status": "source",
+      "group": "rq1_stability"
+    }
+  ],
+  "rq2_grounding": [
+    {
+      "modality": "vision",
+      "path": "experiments/rq2_function_analysis_final.py",
+      "repo_path": "experiments/rq2_grounding/vision/rq2_function_analysis_final.py",
+      "status": "source",
+      "group": "rq2_grounding"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/rq2_function_pair_generator_fixed.py",
+      "repo_path": "experiments/rq2_grounding/vision/rq2_function_pair_generator_fixed.py",
+      "status": "source",
+      "group": "rq2_grounding"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/rq2_grounding_final.py",
+      "repo_path": "experiments/rq2_grounding/vision/rq2_grounding_final.py",
+      "status": "source",
+      "group": "rq2_grounding"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/rq2_grounding_pair_generator.py",
+      "repo_path": "experiments/rq2_grounding/vision/rq2_grounding_pair_generator.py",
+      "status": "source",
+      "group": "rq2_grounding"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq2_nlp_function_analysis_final.py",
+      "repo_path": "experiments/rq2_grounding/nlp/rq2_nlp_function_analysis_final.py",
+      "status": "source",
+      "group": "rq2_grounding"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq2_nlp_function_pair_generator.py",
+      "repo_path": "experiments/rq2_grounding/nlp/rq2_nlp_function_pair_generator.py",
+      "status": "source",
+      "group": "rq2_grounding"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq2_nlp_grounding_final.py",
+      "repo_path": "experiments/rq2_grounding/nlp/rq2_nlp_grounding_final.py",
+      "status": "source",
+      "group": "rq2_grounding"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq2_nlp_grounding_pair_generator.py",
+      "repo_path": "experiments/rq2_grounding/nlp/rq2_nlp_grounding_pair_generator.py",
+      "status": "source",
+      "group": "rq2_grounding"
+    }
+  ],
+  "rq3_distribution_shift": [
+    {
+      "modality": "vision",
+      "path": "experiments/rq3_vision_clean_function_baseline.py",
+      "repo_path": "experiments/rq3_distribution_shift/vision/rq3_vision_clean_function_baseline.py",
+      "status": "source",
+      "group": "rq3_distribution_shift"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/rq4_corruption_function_analysis.py",
+      "repo_path": "experiments/rq3_distribution_shift/vision/rq4_corruption_function_analysis.py",
+      "status": "source",
+      "group": "rq3_distribution_shift"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/rq4_corruption_prediction_cache.py",
+      "repo_path": "experiments/rq3_distribution_shift/vision/rq4_corruption_prediction_cache.py",
+      "status": "source",
+      "group": "rq3_distribution_shift"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq3_nlp_clean_function_baseline.py",
+      "repo_path": "experiments/rq3_distribution_shift/nlp/rq3_nlp_clean_function_baseline.py",
+      "status": "source",
+      "group": "rq3_distribution_shift"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq4_nlp_agnews_corruption_prediction_cache.py",
+      "repo_path": "experiments/rq3_distribution_shift/nlp/rq4_nlp_agnews_corruption_prediction_cache.py",
+      "status": "source",
+      "group": "rq3_distribution_shift"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq4_nlp_anli_cache_normalize.py",
+      "repo_path": "experiments/rq3_distribution_shift/nlp/rq4_nlp_anli_cache_normalize.py",
+      "status": "source",
+      "group": "rq3_distribution_shift"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq4_nlp_anli_prediction_cache.py",
+      "repo_path": "experiments/rq3_distribution_shift/nlp/rq4_nlp_anli_prediction_cache.py",
+      "status": "source",
+      "group": "rq3_distribution_shift"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq4_nlp_corruption_function_analysis.py",
+      "repo_path": "experiments/rq3_distribution_shift/nlp/rq4_nlp_corruption_function_analysis.py",
+      "status": "source",
+      "group": "rq3_distribution_shift"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq4_nlp_mnli_corruption_prediction_cache.py",
+      "repo_path": "experiments/rq3_distribution_shift/nlp/rq4_nlp_mnli_corruption_prediction_cache.py",
+      "status": "source",
+      "group": "rq3_distribution_shift"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq4_nlp_ood_function_analysis_normalized.py",
+      "repo_path": "experiments/rq3_distribution_shift/nlp/rq4_nlp_ood_function_analysis_normalized.py",
+      "status": "source",
+      "group": "rq3_distribution_shift"
+    }
+  ],
+  "rq4_adversarial": [
+    {
+      "modality": "vision",
+      "path": "experiments/attack/rq4_adversarial_function_analysis.py",
+      "repo_path": "experiments/rq4_adversarial/vision/rq4_adversarial_function_analysis.py",
+      "status": "source",
+      "group": "rq4_adversarial"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/attack/rq4_fgsm_attack.py",
+      "repo_path": "experiments/rq4_adversarial/vision/rq4_fgsm_attack.py",
+      "status": "source",
+      "group": "rq4_adversarial"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/attack/rq4_pgd_attack.py",
+      "repo_path": "experiments/rq4_adversarial/vision/rq4_pgd_attack.py",
+      "status": "source",
+      "group": "rq4_adversarial"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/rq4_shared_correct_samples.py",
+      "repo_path": "experiments/rq4_adversarial/vision/rq4_shared_correct_samples.py",
+      "status": "source",
+      "group": "rq4_adversarial"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/attack/rq4_nlp_agnews_adversarial_prediction_cache.py",
+      "repo_path": "experiments/rq4_adversarial/nlp/rq4_nlp_agnews_adversarial_prediction_cache.py",
+      "status": "source",
+      "group": "rq4_adversarial"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/attack/rq4_nlp_mnli_adversarial_prediction_cache.py",
+      "repo_path": "experiments/rq4_adversarial/nlp/rq4_nlp_mnli_adversarial_prediction_cache.py",
+      "status": "source",
+      "group": "rq4_adversarial"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq4_nlp_adversarial_function_analysis.py",
+      "repo_path": "experiments/rq4_adversarial/nlp/rq4_nlp_adversarial_function_analysis.py",
+      "status": "source",
+      "group": "rq4_adversarial"
+    }
+  ],
+  "shared_clean": [
+    {
+      "modality": "vision",
+      "path": "experiments/prediction_cache_fixed_all_rq2.py",
+      "repo_path": "experiments/shared_clean/vision/prediction_cache_fixed_all_rq2.py",
+      "status": "source",
+      "group": "shared_clean"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/prf_cache_fixed_all_rq2.py",
+      "repo_path": "experiments/shared_clean/vision/prf_cache_fixed_all_rq2.py",
+      "status": "source",
+      "group": "shared_clean"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/rq3_function_extended_analysis.py",
+      "repo_path": "experiments/shared_clean/vision/rq3_function_extended_analysis.py",
+      "status": "source",
+      "group": "shared_clean"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/rq3_function_extended_pair_generator.py",
+      "repo_path": "experiments/shared_clean/vision/rq3_function_extended_pair_generator.py",
+      "status": "source",
+      "group": "shared_clean"
+    },
+    {
+      "modality": "vision",
+      "path": "experiments/rq4_clean_similarity_master.py",
+      "repo_path": "experiments/shared_clean/vision/rq4_clean_similarity_master.py",
+      "status": "source",
+      "group": "shared_clean"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/prediction_cache_nlp_rq2.py",
+      "repo_path": "experiments/shared_clean/nlp/prediction_cache_nlp_rq2.py",
+      "status": "source",
+      "group": "shared_clean"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/prf_cache_nlp_rq2.py",
+      "repo_path": "experiments/shared_clean/nlp/prf_cache_nlp_rq2.py",
+      "status": "source",
+      "group": "shared_clean"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq3_nlp_function_extended_analysis.py",
+      "repo_path": "experiments/shared_clean/nlp/rq3_nlp_function_extended_analysis.py",
+      "status": "source",
+      "group": "shared_clean"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/rq3_nlp_function_extended_pair_generator.py",
+      "repo_path": "experiments/shared_clean/nlp/rq3_nlp_function_extended_pair_generator.py",
+      "status": "source",
+      "group": "shared_clean"
+    }
+  ],
+  "support": [
+    {
+      "modality": "vision",
+      "path": "experiments/scan_model_collection.py",
+      "repo_path": "experiments/support/vision/scan_model_collection.py",
+      "status": "source",
+      "group": "support"
+    },
+    {
+      "modality": "nlp",
+      "path": "experiments/scan_model_collection.py",
+      "repo_path": "experiments/support/nlp/scan_model_collection.py",
+      "status": "source",
+      "group": "support"
+    }
+  ]
+}

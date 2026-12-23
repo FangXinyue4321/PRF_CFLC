@@ -1,0 +1,31 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# External inputs and generated artifacts (root-level only)
+/external_data/
+/datasets/
+/saved_models/
+/results/
+/workspace/
+/checkpoints/
+/saved_prfs/
+/saved_predictions/
+/saved_representations/
+/generated_datasets/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.log

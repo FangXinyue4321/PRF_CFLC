@@ -1,0 +1,32 @@
+{
+  "bert_base_uncased/aug2/model1": {
+    "entailment": 0,
+    "neutral": 1,
+    "contradiction": 2
+  },
+  "bert_base_uncased/aug2/model2": {
+    "entailment": 0,
+    "neutral": 1,
+    "contradiction": 2
+  },
+  "bert_base_uncased/aug2/model3": {
+    "entailment": 0,
+    "neutral": 1,
+    "contradiction": 2
+  },
+  "albert_base_v2/aug2/model1": {
+    "entailment": 0,
+    "neutral": 1,
+    "contradiction": 2
+  },
+  "albert_base_v2/aug2/model2": {
+    "entailment": 0,
+    "neutral": 1,
+    "contradiction": 2
+  },
+  "albert_base_v2/aug2/model3": {
+    "entailment": 0,
+    "neutral": 1,
+    "contradiction": 2
+  }
+}
